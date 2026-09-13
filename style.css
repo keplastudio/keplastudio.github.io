@@ -272,6 +272,11 @@ nav {
   color: var(--green);
 }
 
+.status-live {
+  background: var(--green);
+  color: #fff;
+}
+
 .status-dev {
   background: #faeeda;
   color: #854f0b;
