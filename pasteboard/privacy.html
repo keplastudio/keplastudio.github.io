@@ -28,42 +28,53 @@
   <section class="section privacy-page" style="padding-top: 3rem;">
     <a href="../index.html" class="back-link">← Back to Kepla Studio</a>
     <h1>Privacy Policy — Pasteboard</h1>
-    <p class="last-updated">Last updated: May 2026</p>
+    <p class="last-updated">Last updated: 21 September 2026</p>
 
     <h2>1. Data Collection</h2>
-    <p>Pasteboard does <strong>not</strong> collect, transmit, or share any personal data. All clipboard content you capture stays exclusively on your device.</p>
+    <p>Pasteboard does not require an account and has no developer server. We do not collect or receive your clips, categories, or settings — they stay on your device. The only processing that leaves your device is performed by Google, described in the sections below.</p>
 
     <h2>2. On-Device Storage</h2>
-    <p>Everything Pasteboard saves — text clips, images, categories, and settings — is stored locally in a private database accessible only by the app. No data is sent to any server or third party.</p>
+    <p>Everything Pasteboard saves — text clips, images, categories, and settings — is stored in a local database on your device, accessible only by the app. We cannot read it.</p>
 
     <h2>3. Encryption</h2>
-    <p>Content stored in private categories is encrypted using AES-128 (CBC/PKCS5Padding) before being written to the local database. Access requires biometric authentication (fingerprint or device unlock).</p>
+    <p>Content stored in private categories is encrypted with <strong>AES-256-GCM</strong> before being written to the local database. The encryption key is derived on your device and never leaves it. Opening a private category requires biometric authentication (fingerprint or device unlock).</p>
 
     <h2>4. Permissions</h2>
-    <p>Pasteboard may request the following permissions:</p>
+    <p>Pasteboard declares the following permissions and services:</p>
     <ul>
       <li><strong>Accessibility Service</strong> — to detect clipboard changes and auto-save copied content. Optional; the app works manually without it.</li>
-      <li><strong>Internet</strong> — used exclusively for Google Play Billing to verify the Pro license. No other data is transmitted.</li>
+      <li><strong>Internet</strong> — used only for optional Google Drive backup, Google Play Billing, and Google ML Kit OCR telemetry. Nothing else is transmitted.</li>
+      <li><strong>Network state</strong> — to check connectivity before a backup or restore and during purchases.</li>
+      <li><strong>Billing</strong> — to process the optional Pro in-app purchase through Google Play.</li>
     </ul>
 
     <h2>5. In-App Purchases</h2>
-    <p>The Pro upgrade is processed through Google Play Billing. Kepla Studio does not receive or store any payment information. Google's own privacy policy governs that transaction.</p>
+    <p>The Pro upgrade is processed through Google Play Billing. Kepla Studio does not receive or store any payment information. Google handles the payment and its own privacy policy governs that transaction.</p>
 
-    <h2>6. Third Parties</h2>
-    <p>Pasteboard does not integrate any third-party analytics, advertising, or tracking SDKs. No data is shared with third parties.</p>
+    <h2>6. Google Drive Backup</h2>
+    <p>Backup and restore are optional and always started by you. If you enable backup, the app uploads a backup encrypted on your device with a key derived from your Google account into the <code>appDataFolder</code> of your own Google Drive. We cannot access this backup.</p>
 
-    <h2>7. Data Deletion</h2>
-    <p>You can delete individual clips, categories, or all app data at any time from within the app. When deleted through the app, data is permanently removed from the local database immediately.</p>
-    <p>Pasteboard uses Android Auto Backup. App data may be backed up to your personal Google Drive for restoration after reinstallation. This backup is managed by Android, tied to your Google account, encrypted in transit, and never accessible to Kepla Studio.</p>
+    <h2>7. Android Auto Backup</h2>
+    <p>Android may back up app data to your own Google account as part of the operating system's backup service. You control this in your device settings. We do not receive this data.</p>
 
-    <h2>8. GDPR</h2>
-    <p>As Pasteboard does not collect personal data, GDPR obligations are minimal. All app data is stored locally on your device. EU users can delete it at any time from within the app.</p>
+    <h2>8. OCR (Google ML Kit)</h2>
+    <p>When you use OCR to extract text from an image, the OCR service is provided by Google's ML Kit. Google receives device information, app information, a per-installation identifier, performance metrics, and API configuration for diagnostics and usage analytics. It does not receive your images or the extracted text. See Google's ML Kit data disclosure for details.</p>
 
-    <h2>9. Changes</h2>
-    <p>This policy may be updated from time to time. Changes will be posted on this page.</p>
+    <h2>9. Third Parties</h2>
+    <p>Pasteboard contains no advertising, no tracking, and no analytics of our own. The only third-party processing is Google's: ML Kit OCR, Google Play Billing, and the backups you choose to make in your own Google Drive or through Android Auto Backup. Each is governed by Google's privacy policy.</p>
 
-    <h2>10. Contact</h2>
-    <p>If you have questions about this policy, contact us at <a href="mailto:keplastudio@gmail.com">keplastudio@gmail.com</a>.</p>
+    <h2>10. Data Deletion and Retention</h2>
+    <p>You can delete clips and categories in the app, empty the trash to remove them for good, clear the app's storage in Android settings, or uninstall the app. A Google Drive backup is removed by deleting the app's data in Google Drive. We keep no developer-side copies of your data.</p>
+    <p>To request deletion of any data associated with you, email <a href="mailto:keplastudio@gmail.com">keplastudio@gmail.com</a>. We respond within 30 days.</p>
+
+    <h2>11. Your Rights</h2>
+    <p>You can access, correct, or delete your data at any time using the controls described above. For any access or deletion request, contact us at <a href="mailto:keplastudio@gmail.com">keplastudio@gmail.com</a> and we will respond within 30 days.</p>
+
+    <h2>12. Changes</h2>
+    <p>This policy may be updated from time to time. When it changes, the "Last updated" date on this page changes. Material changes will be reflected in the app or the store listing.</p>
+
+    <h2>13. Contact</h2>
+    <p>If you have questions about this policy, contact Kepla Studio (Albert Val i Vila) at <a href="mailto:keplastudio@gmail.com">keplastudio@gmail.com</a>.</p>
   </section>
 
   <footer>
